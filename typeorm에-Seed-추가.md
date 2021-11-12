@@ -49,6 +49,9 @@ export default class CreateData implements Seeder {
 }
 ```
 
+seeding관련 코드는 `typeorm-seeding` 브랜치에 있습니다.
 
-
-이렇게 생성한 History Data로 거래내역 조회 성능 개선 테스트를 진행하였습니다. 
+### 참고 링크
+[https://github.com/w3tecch/typeorm-seeding](https://github.com/w3tecch/typeorm-seeding)
+[https://velog.io/@vagabondms/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-typeORM%EC%97%90-Seed-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0](https://velog.io/@vagabondms/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-typeORM%EC%97%90-Seed-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+[https://kirca322.tistory.com/37](https://kirca322.tistory.com/37)
